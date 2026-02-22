@@ -30,11 +30,7 @@ repository, and then selecting the `Download ZIP` option.
 
 ---
 
-
-
----
-
-# Wallpaper Collection
+## Wallpaper Collection
 
 A preview of all wallpapers in this repository.
 
