@@ -3,10 +3,8 @@
 This repository contains a collection of curated wallpapers. To clone this
 repository, use one of the following methods.
 
-1. **Full:** for those familiar with command-line interfaces
-   (CLI).
-2. **Minimal:** for those who do not want to clone the entire
-   repository, and only want the wallpapers.
+1. **Full:** for those familiar with command-line interfaces.
+2. **Minimal:** Those who do not want to clone the entire repository.
 3. **Additional:** see instructions below.
 
 ## Full
@@ -64,12 +62,6 @@ A preview of all wallpapers in this repository.
 ![14 - BgotbjS.jpg](<images/14 - BgotbjS.jpg>)  
 [Download 14 - BgotbjS.jpg](<images/14 - BgotbjS.jpg>)
 
-![1550481504038_0.jpg](<images/1550481504038_0.jpg>)  
-[Download 1550481504038_0.jpg](<images/1550481504038_0.jpg>)
-
-![1622838138777.jpg](<images/1622838138777.jpg>)  
-[Download 1622838138777.jpg](<images/1622838138777.jpg>)
-
 ![165682-nasa-mars-international-space-station-mars-exploration-program-planet-1920x1080.jpg](<images/165682-nasa-mars-international-space-station-mars-exploration-program-planet-1920x1080.jpg>)  
 [Download 165682-nasa-mars-international-space-station-mars-exploration-program-planet-1920x1080.jpg](<images/165682-nasa-mars-international-space-station-mars-exploration-program-planet-1920x1080.jpg>)
 
@@ -82,8 +74,17 @@ A preview of all wallpapers in this repository.
 ![2021-07-06_05-50.jpg](<images/2021-07-06_05-50.jpg>)  
 [Download 2021-07-06_05-50.jpg](<images/2021-07-06_05-50.jpg>)
 
+![2117954-3840x2160-desktop-4k-dark-wallpaper-photo.jpg](<images/2117954-3840x2160-desktop-4k-dark-wallpaper-photo.jpg>)  
+[Download 2117954-3840x2160-desktop-4k-dark-wallpaper-photo.jpg](<images/2117954-3840x2160-desktop-4k-dark-wallpaper-photo.jpg>)
+
+![2118535-1920x1080-desktop-1080p-dark-background.jpg](<images/2118535-1920x1080-desktop-1080p-dark-background.jpg>)  
+[Download 2118535-1920x1080-desktop-1080p-dark-background.jpg](<images/2118535-1920x1080-desktop-1080p-dark-background.jpg>)
+
 ![26-Tahoe-Beach-Dusk-thumb.jpeg](<images/26-Tahoe-Beach-Dusk-thumb.jpeg>)  
 [Download 26-Tahoe-Beach-Dusk-thumb.jpeg](<images/26-Tahoe-Beach-Dusk-thumb.jpeg>)
+
+![31115-3840x2160-desktop-4k-japan-wallpaper-photo.jpg](<images/31115-3840x2160-desktop-4k-japan-wallpaper-photo.jpg>)  
+[Download 31115-3840x2160-desktop-4k-japan-wallpaper-photo.jpg](<images/31115-3840x2160-desktop-4k-japan-wallpaper-photo.jpg>)
 
 ![37 - zZ6lun8.jpg](<images/37 - zZ6lun8.jpg>)  
 [Download 37 - zZ6lun8.jpg](<images/37 - zZ6lun8.jpg>)
@@ -103,11 +104,20 @@ A preview of all wallpapers in this repository.
 ![55ngdU0.jpg](<images/55ngdU0.jpg>)  
 [Download 55ngdU0.jpg](<images/55ngdU0.jpg>)
 
-![59 - Po7I8eZ.jpg](<images/59 - Po7I8eZ.jpg>)  
-[Download 59 - Po7I8eZ.jpg](<images/59 - Po7I8eZ.jpg>)
+![5825622.jpg](<images/5825622.jpg>)  
+[Download 5825622.jpg](<images/5825622.jpg>)
+
+![5826766.jpg](<images/5826766.jpg>)  
+[Download 5826766.jpg](<images/5826766.jpg>)
+
+![5827187.jpg](<images/5827187.jpg>)  
+[Download 5827187.jpg](<images/5827187.jpg>)
 
 ![6QbF0pb.jpg](<images/6QbF0pb.jpg>)  
 [Download 6QbF0pb.jpg](<images/6QbF0pb.jpg>)
+
+![776956-3840x2160-desktop-4k-athens-wallpaper-photo.jpg](<images/776956-3840x2160-desktop-4k-athens-wallpaper-photo.jpg>)  
+[Download 776956-3840x2160-desktop-4k-athens-wallpaper-photo.jpg](<images/776956-3840x2160-desktop-4k-athens-wallpaper-photo.jpg>)
 
 ![9hMxcHr.jpg](<images/9hMxcHr.jpg>)  
 [Download 9hMxcHr.jpg](<images/9hMxcHr.jpg>)
@@ -148,15 +158,6 @@ A preview of all wallpapers in this repository.
 ![a_flower_on_a_dark_background.png](<images/a_flower_on_a_dark_background.png>)  
 [Download a_flower_on_a_dark_background.png](<images/a_flower_on_a_dark_background.png>)
 
-![a_foggy_forest_with_trees.jpg](<images/a_foggy_forest_with_trees.jpg>)  
-[Download a_foggy_forest_with_trees.jpg](<images/a_foggy_forest_with_trees.jpg>)
-
-![a_group_of_light_bulbs_from_the_ceiling.jpg](<images/a_group_of_light_bulbs_from_the_ceiling.jpg>)  
-[Download a_group_of_light_bulbs_from_the_ceiling.jpg](<images/a_group_of_light_bulbs_from_the_ceiling.jpg>)
-
-![a_group_of_people_standing_in_a_room_with_a_large_globe.jpg](<images/a_group_of_people_standing_in_a_room_with_a_large_globe.jpg>)  
-[Download a_group_of_people_standing_in_a_room_with_a_large_globe.jpg](<images/a_group_of_people_standing_in_a_room_with_a_large_globe.jpg>)
-
 ![a_group_of_symbols_on_a_black_background.jpg](<images/a_group_of_symbols_on_a_black_background.jpg>)  
 [Download a_group_of_symbols_on_a_black_background.jpg](<images/a_group_of_symbols_on_a_black_background.jpg>)
 
@@ -165,9 +166,6 @@ A preview of all wallpapers in this repository.
 
 ![a_purple_and_orange_mountain_range.png](<images/a_purple_and_orange_mountain_range.png>)  
 [Download a_purple_and_orange_mountain_range.png](<images/a_purple_and_orange_mountain_range.png>)
-
-![a_road_with_trees_and_a_mountain_in_the_background.png](<images/a_road_with_trees_and_a_mountain_in_the_background.png>)  
-[Download a_road_with_trees_and_a_mountain_in_the_background.png](<images/a_road_with_trees_and_a_mountain_in_the_background.png>)
 
 ![a_screenshot_of_a_video_game.png](<images/a_screenshot_of_a_video_game.png>)  
 [Download a_screenshot_of_a_video_game.png](<images/a_screenshot_of_a_video_game.png>)
@@ -187,20 +185,8 @@ A preview of all wallpapers in this repository.
 ![aesthetic_deer.png](<images/aesthetic_deer.png>)  
 [Download aesthetic_deer.png](<images/aesthetic_deer.png>)
 
-![AFq5r6j.jpeg](<images/AFq5r6j.jpeg>)  
-[Download AFq5r6j.jpeg](<images/AFq5r6j.jpeg>)
-
 ![alexandra-mirghe-mu6b4R4mAwg-unsplash.jpg](<images/alexandra-mirghe-mu6b4R4mAwg-unsplash.jpg>)  
 [Download alexandra-mirghe-mu6b4R4mAwg-unsplash.jpg](<images/alexandra-mirghe-mu6b4R4mAwg-unsplash.jpg>)
-
-![Alien-Planet-High-Definition-Wallpaper-08689.jpg](<images/Alien-Planet-High-Definition-Wallpaper-08689.jpg>)  
-[Download Alien-Planet-High-Definition-Wallpaper-08689.jpg](<images/Alien-Planet-High-Definition-Wallpaper-08689.jpg>)
-
-![anders-jilden-AkUR27wtaxs-unsplash.jpg](<images/anders-jilden-AkUR27wtaxs-unsplash.jpg>)  
-[Download anders-jilden-AkUR27wtaxs-unsplash.jpg](<images/anders-jilden-AkUR27wtaxs-unsplash.jpg>)
-
-![andy-he-PuJc2Sodi94-unsplash.jpg](<images/andy-he-PuJc2Sodi94-unsplash.jpg>)  
-[Download andy-he-PuJc2Sodi94-unsplash.jpg](<images/andy-he-PuJc2Sodi94-unsplash.jpg>)
 
 ![bay.JPG](<images/bay.JPG>)  
 [Download bay.JPG](<images/bay.JPG>)
@@ -211,17 +197,8 @@ A preview of all wallpapers in this repository.
 ![Beautiful sea view wallpaper.jpg.jpg](<images/Beautiful sea view wallpaper.jpg.jpg>)  
 [Download Beautiful sea view wallpaper.jpg.jpg](<images/Beautiful sea view wallpaper.jpg.jpg>)
 
-![Bu6LptP.jpg](<images/Bu6LptP.jpg>)  
-[Download Bu6LptP.jpg](<images/Bu6LptP.jpg>)
-
 ![cafe-at-night_00_3840x2160.png](<images/cafe-at-night_00_3840x2160.png>)  
 [Download cafe-at-night_00_3840x2160.png](<images/cafe-at-night_00_3840x2160.png>)
-
-![cedric-letsch-iMRKdRT3ZZ0-unsplash.jpg](<images/cedric-letsch-iMRKdRT3ZZ0-unsplash.jpg>)  
-[Download cedric-letsch-iMRKdRT3ZZ0-unsplash.jpg](<images/cedric-letsch-iMRKdRT3ZZ0-unsplash.jpg>)
-
-![city_night_panorama_117682_3840x2160.jpg](<images/city_night_panorama_117682_3840x2160.jpg>)  
-[Download city_night_panorama_117682_3840x2160.jpg](<images/city_night_panorama_117682_3840x2160.jpg>)
 
 ![Close-Up-Widescreen-Wallpapers-05394.jpg](<images/Close-Up-Widescreen-Wallpapers-05394.jpg>)  
 [Download Close-Up-Widescreen-Wallpapers-05394.jpg](<images/Close-Up-Widescreen-Wallpapers-05394.jpg>)
@@ -229,8 +206,14 @@ A preview of all wallpapers in this repository.
 ![clouds.JPG](<images/clouds.JPG>)  
 [Download clouds.JPG](<images/clouds.JPG>)
 
+![colorful-planets.jpg](<images/colorful-planets.jpg>)  
+[Download colorful-planets.jpg](<images/colorful-planets.jpg>)
+
 ![Cosmodrome-Wallpaper-1920x1080-61072.jpg](<images/Cosmodrome-Wallpaper-1920x1080-61072.jpg>)  
 [Download Cosmodrome-Wallpaper-1920x1080-61072.jpg](<images/Cosmodrome-Wallpaper-1920x1080-61072.jpg>)
+
+![CustomKeyboard.png](<images/CustomKeyboard.png>)  
+[Download CustomKeyboard.png](<images/CustomKeyboard.png>)
 
 ![Dark boat wallpaper.jpg](<images/Dark boat wallpaper.jpg>)  
 [Download Dark boat wallpaper.jpg](<images/Dark boat wallpaper.jpg>)
@@ -238,26 +221,14 @@ A preview of all wallpapers in this repository.
 ![Dark-Night-Park-Best-Wallpaper-84061.jpg](<images/Dark-Night-Park-Best-Wallpaper-84061.jpg>)  
 [Download Dark-Night-Park-Best-Wallpaper-84061.jpg](<images/Dark-Night-Park-Best-Wallpaper-84061.jpg>)
 
-![dark-pixel-mountain.jpg](<images/dark-pixel-mountain.jpg>)  
-[Download dark-pixel-mountain.jpg](<images/dark-pixel-mountain.jpg>)
-
-![davide-cattaneo-VgRa7KL7Pzk-unsplash.jpg](<images/davide-cattaneo-VgRa7KL7Pzk-unsplash.jpg>)  
-[Download davide-cattaneo-VgRa7KL7Pzk-unsplash.jpg](<images/davide-cattaneo-VgRa7KL7Pzk-unsplash.jpg>)
-
 ![debian.png](<images/debian.png>)  
 [Download debian.png](<images/debian.png>)
-
-![Desert 4.jpg](<images/Desert 4.jpg>)  
-[Download Desert 4.jpg](<images/Desert 4.jpg>)
-
-![Desert-Road-Wallpaper-1920x1080-59855.jpg](<images/Desert-Road-Wallpaper-1920x1080-59855.jpg>)  
-[Download Desert-Road-Wallpaper-1920x1080-59855.jpg](<images/Desert-Road-Wallpaper-1920x1080-59855.jpg>)
 
 ![DFe6FpD.jpg](<images/DFe6FpD.jpg>)  
 [Download DFe6FpD.jpg](<images/DFe6FpD.jpg>)
 
-![dragisa-braunovic-vAiCza4PuGk-unsplash.jpg](<images/dragisa-braunovic-vAiCza4PuGk-unsplash.jpg>)  
-[Download dragisa-braunovic-vAiCza4PuGk-unsplash.jpg](<images/dragisa-braunovic-vAiCza4PuGk-unsplash.jpg>)
+![DSADwallpaperflare.com_wallpaper.jpg](<images/DSADwallpaperflare.com_wallpaper.jpg>)  
+[Download DSADwallpaperflare.com_wallpaper.jpg](<images/DSADwallpaperflare.com_wallpaper.jpg>)
 
 ![eberhard-grossgasteiger-yF9Tm4qrYmM-unsplash.jpg](<images/eberhard-grossgasteiger-yF9Tm4qrYmM-unsplash.jpg>)  
 [Download eberhard-grossgasteiger-yF9Tm4qrYmM-unsplash.jpg](<images/eberhard-grossgasteiger-yF9Tm4qrYmM-unsplash.jpg>)
@@ -265,20 +236,14 @@ A preview of all wallpapers in this repository.
 ![em-rofi.webp](<images/em-rofi.webp>)  
 [Download em-rofi.webp](<images/em-rofi.webp>)
 
-![federico-bottos-JUFuI-kBtas-unsplash.jpg](<images/federico-bottos-JUFuI-kBtas-unsplash.jpg>)  
-[Download federico-bottos-JUFuI-kBtas-unsplash.jpg](<images/federico-bottos-JUFuI-kBtas-unsplash.jpg>)
-
-![ffpgz5z.jpeg](<images/ffpgz5z.jpeg>)  
-[Download ffpgz5z.jpeg](<images/ffpgz5z.jpeg>)
+![fractal.png](<images/fractal.png>)  
+[Download fractal.png](<images/fractal.png>)
 
 ![G1ycvgi.jpg](<images/G1ycvgi.jpg>)  
 [Download G1ycvgi.jpg](<images/G1ycvgi.jpg>)
 
 ![Galaxy sky wallpaper.jpg](<images/Galaxy sky wallpaper.jpg>)  
 [Download Galaxy sky wallpaper.jpg](<images/Galaxy sky wallpaper.jpg>)
-
-![george-dagerotip-uAbzbIphr4s-unsplash.jpg](<images/george-dagerotip-uAbzbIphr4s-unsplash.jpg>)  
-[Download george-dagerotip-uAbzbIphr4s-unsplash.jpg](<images/george-dagerotip-uAbzbIphr4s-unsplash.jpg>)
 
 ![jan-valecka-2sxvjKRowvw-unsplash.jpg](<images/jan-valecka-2sxvjKRowvw-unsplash.jpg>)  
 [Download jan-valecka-2sxvjKRowvw-unsplash.jpg](<images/jan-valecka-2sxvjKRowvw-unsplash.jpg>)
@@ -292,12 +257,6 @@ A preview of all wallpapers in this repository.
 ![kccgzF7.jpg](<images/kccgzF7.jpg>)  
 [Download kccgzF7.jpg](<images/kccgzF7.jpg>)
 
-![KDE PLasma Dark 008 4K.jpg](<images/KDE PLasma Dark 008 4K.jpg>)  
-[Download KDE PLasma Dark 008 4K.jpg](<images/KDE PLasma Dark 008 4K.jpg>)
-
-![KDE PLasma Dark 009 4K.jpg](<images/KDE PLasma Dark 009 4K.jpg>)  
-[Download KDE PLasma Dark 009 4K.jpg](<images/KDE PLasma Dark 009 4K.jpg>)
-
 ![KDE Plasma Dark 019 4K.jpg](<images/KDE Plasma Dark 019 4K.jpg>)  
 [Download KDE Plasma Dark 019 4K.jpg](<images/KDE Plasma Dark 019 4K.jpg>)
 
@@ -310,32 +269,14 @@ A preview of all wallpapers in this repository.
 ![kyoto_streets.png](<images/kyoto_streets.png>)  
 [Download kyoto_streets.png](<images/kyoto_streets.png>)
 
-![mateusz-klein-a1BlhTu0lMI-unsplash.jpg](<images/mateusz-klein-a1BlhTu0lMI-unsplash.jpg>)  
-[Download mateusz-klein-a1BlhTu0lMI-unsplash.jpg](<images/mateusz-klein-a1BlhTu0lMI-unsplash.jpg>)
-
 ![mobile-suit-gundam-7680x4320-14869.png](<images/mobile-suit-gundam-7680x4320-14869.png>)  
 [Download mobile-suit-gundam-7680x4320-14869.png](<images/mobile-suit-gundam-7680x4320-14869.png>)
-
-![Monochrome-Desktop-Wallpaper-84501.jpg](<images/Monochrome-Desktop-Wallpaper-84501.jpg>)  
-[Download Monochrome-Desktop-Wallpaper-84501.jpg](<images/Monochrome-Desktop-Wallpaper-84501.jpg>)
 
 ![moon.jpg](<images/moon.jpg>)  
 [Download moon.jpg](<images/moon.jpg>)
 
-![Mountain-Road-Wallpaper-2000x1333-60071.jpg](<images/Mountain-Road-Wallpaper-2000x1333-60071.jpg>)  
-[Download Mountain-Road-Wallpaper-2000x1333-60071.jpg](<images/Mountain-Road-Wallpaper-2000x1333-60071.jpg>)
-
 ![Nebula-Cosmos-HD-Desktop-Wallpaper-61577.jpg](<images/Nebula-Cosmos-HD-Desktop-Wallpaper-61577.jpg>)  
 [Download Nebula-Cosmos-HD-Desktop-Wallpaper-61577.jpg](<images/Nebula-Cosmos-HD-Desktop-Wallpaper-61577.jpg>)
-
-![neon-car2.png](<images/neon-car2.png>)  
-[Download neon-car2.png](<images/neon-car2.png>)
-
-![Night seascape Bergen.jpg](<images/Night seascape Bergen.jpg>)  
-[Download Night seascape Bergen.jpg](<images/Night seascape Bergen.jpg>)
-
-![paul-gilmore-YR-oXTkOtLo-unsplash.jpg](<images/paul-gilmore-YR-oXTkOtLo-unsplash.jpg>)  
-[Download paul-gilmore-YR-oXTkOtLo-unsplash.jpg](<images/paul-gilmore-YR-oXTkOtLo-unsplash.jpg>)
 
 ![pexels-evgeny-tchebotarev-2187605.jpg](<images/pexels-evgeny-tchebotarev-2187605.jpg>)  
 [Download pexels-evgeny-tchebotarev-2187605.jpg](<images/pexels-evgeny-tchebotarev-2187605.jpg>)
@@ -345,15 +286,6 @@ A preview of all wallpapers in this repository.
 
 ![pexels-gashif-rheza-1486121.jpg](<images/pexels-gashif-rheza-1486121.jpg>)  
 [Download pexels-gashif-rheza-1486121.jpg](<images/pexels-gashif-rheza-1486121.jpg>)
-
-![pexels-pixabay-414144.jpg](<images/pexels-pixabay-414144.jpg>)  
-[Download pexels-pixabay-414144.jpg](<images/pexels-pixabay-414144.jpg>)
-
-![photo-1506905925346-21bda4d32df4.avif](<images/photo-1506905925346-21bda4d32df4.avif>)  
-[Download photo-1506905925346-21bda4d32df4.avif](<images/photo-1506905925346-21bda4d32df4.avif>)
-
-![pNurXGM.jpg](<images/pNurXGM.jpg>)  
-[Download pNurXGM.jpg](<images/pNurXGM.jpg>)
 
 ![Qln1z9x.jpg](<images/Qln1z9x.jpg>)  
 [Download Qln1z9x.jpg](<images/Qln1z9x.jpg>)
@@ -367,20 +299,14 @@ A preview of all wallpapers in this repository.
 ![Saturn-HD-Photos-03461.jpg](<images/Saturn-HD-Photos-03461.jpg>)  
 [Download Saturn-HD-Photos-03461.jpg](<images/Saturn-HD-Photos-03461.jpg>)
 
-![saturn-rings.jpg](<images/saturn-rings.jpg>)  
-[Download saturn-rings.jpg](<images/saturn-rings.jpg>)
-
-![se56JsQ.jpg](<images/se56JsQ.jpg>)  
-[Download se56JsQ.jpg](<images/se56JsQ.jpg>)
-
 ![sora-sagano-FAFPHHh8lnc-unsplash.jpg](<images/sora-sagano-FAFPHHh8lnc-unsplash.jpg>)  
 [Download sora-sagano-FAFPHHh8lnc-unsplash.jpg](<images/sora-sagano-FAFPHHh8lnc-unsplash.jpg>)
 
+![Space.png](<images/Space.png>)  
+[Download Space.png](<images/Space.png>)
+
 ![sunset_yosemite_valley_oleg_chursin.jpg](<images/sunset_yosemite_valley_oleg_chursin.jpg>)  
 [Download sunset_yosemite_valley_oleg_chursin.jpg](<images/sunset_yosemite_valley_oleg_chursin.jpg>)
-
-![tree_in_water_anaka_otago_ken_cheung.jpg](<images/tree_in_water_anaka_otago_ken_cheung.jpg>)  
-[Download tree_in_water_anaka_otago_ken_cheung.jpg](<images/tree_in_water_anaka_otago_ken_cheung.jpg>)
 
 ![UEJLpxP.jpg](<images/UEJLpxP.jpg>)  
 [Download UEJLpxP.jpg](<images/UEJLpxP.jpg>)
@@ -388,8 +314,20 @@ A preview of all wallpapers in this repository.
 ![UktajFl.jpg](<images/UktajFl.jpg>)  
 [Download UktajFl.jpg](<images/UktajFl.jpg>)
 
-![uoH3RT4.jpg](<images/uoH3RT4.jpg>)  
-[Download uoH3RT4.jpg](<images/uoH3RT4.jpg>)
+![various-arch-1-4k.png](<images/various-arch-1-4k.png>)  
+[Download various-arch-1-4k.png](<images/various-arch-1-4k.png>)
+
+![various-arch-2-4k.png](<images/various-arch-2-4k.png>)  
+[Download various-arch-2-4k.png](<images/various-arch-2-4k.png>)
+
+![various-os-1-4k.png](<images/various-os-1-4k.png>)  
+[Download various-os-1-4k.png](<images/various-os-1-4k.png>)
+
+![various-os-2-4k.png](<images/various-os-2-4k.png>)  
+[Download various-os-2-4k.png](<images/various-os-2-4k.png>)
+
+![various-os-3-4k.png](<images/various-os-3-4k.png>)  
+[Download various-os-3-4k.png](<images/various-os-3-4k.png>)
 
 ![Vase-Best-Wallpaper-29977.jpg](<images/Vase-Best-Wallpaper-29977.jpg>)  
 [Download Vase-Best-Wallpaper-29977.jpg](<images/Vase-Best-Wallpaper-29977.jpg>)
@@ -399,6 +337,9 @@ A preview of all wallpapers in this repository.
 
 ![Volcano-Background-Wallpaper-09749.jpg](<images/Volcano-Background-Wallpaper-09749.jpg>)  
 [Download Volcano-Background-Wallpaper-09749.jpg](<images/Volcano-Background-Wallpaper-09749.jpg>)
+
+![wallhaven-1pop9w.jpg](<images/wallhaven-1pop9w.jpg>)  
+[Download wallhaven-1pop9w.jpg](<images/wallhaven-1pop9w.jpg>)
 
 ![wallhaven-1qp7m3.png](<images/wallhaven-1qp7m3.png>)  
 [Download wallhaven-1qp7m3.png](<images/wallhaven-1qp7m3.png>)
@@ -412,14 +353,20 @@ A preview of all wallpapers in this repository.
 ![wallhaven-21y92m.jpg](<images/wallhaven-21y92m.jpg>)  
 [Download wallhaven-21y92m.jpg](<images/wallhaven-21y92m.jpg>)
 
-![wallhaven-4xo1pd.jpg](<images/wallhaven-4xo1pd.jpg>)  
-[Download wallhaven-4xo1pd.jpg](<images/wallhaven-4xo1pd.jpg>)
+![wallhaven-3lzjev.png](<images/wallhaven-3lzjev.png>)  
+[Download wallhaven-3lzjev.png](<images/wallhaven-3lzjev.png>)
 
-![wallhaven-5w8pv8.jpg](<images/wallhaven-5w8pv8.jpg>)  
-[Download wallhaven-5w8pv8.jpg](<images/wallhaven-5w8pv8.jpg>)
+![wallhaven-48gjp1.jpg](<images/wallhaven-48gjp1.jpg>)  
+[Download wallhaven-48gjp1.jpg](<images/wallhaven-48gjp1.jpg>)
 
-![wallhaven-6ll9w7.jpg](<images/wallhaven-6ll9w7.jpg>)  
-[Download wallhaven-6ll9w7.jpg](<images/wallhaven-6ll9w7.jpg>)
+![wallhaven-49jl8x.jpg](<images/wallhaven-49jl8x.jpg>)  
+[Download wallhaven-49jl8x.jpg](<images/wallhaven-49jl8x.jpg>)
+
+![wallhaven-4d8k7o.jpg](<images/wallhaven-4d8k7o.jpg>)  
+[Download wallhaven-4d8k7o.jpg](<images/wallhaven-4d8k7o.jpg>)
+
+![wallhaven-6kg817.jpg](<images/wallhaven-6kg817.jpg>)  
+[Download wallhaven-6kg817.jpg](<images/wallhaven-6kg817.jpg>)
 
 ![wallhaven-6llo8x.jpg](<images/wallhaven-6llo8x.jpg>)  
 [Download wallhaven-6llo8x.jpg](<images/wallhaven-6llo8x.jpg>)
@@ -430,11 +377,14 @@ A preview of all wallpapers in this repository.
 ![wallhaven-6lozrl.png](<images/wallhaven-6lozrl.png>)  
 [Download wallhaven-6lozrl.png](<images/wallhaven-6lozrl.png>)
 
-![wallhaven-855vqj.jpg](<images/wallhaven-855vqj.jpg>)  
-[Download wallhaven-855vqj.jpg](<images/wallhaven-855vqj.jpg>)
+![wallhaven-8318zk.jpg](<images/wallhaven-8318zk.jpg>)  
+[Download wallhaven-8318zk.jpg](<images/wallhaven-8318zk.jpg>)
 
-![wallhaven-8g5z92.png](<images/wallhaven-8g5z92.png>)  
-[Download wallhaven-8g5z92.png](<images/wallhaven-8g5z92.png>)
+![wallhaven-8gj98y.png](<images/wallhaven-8gj98y.png>)  
+[Download wallhaven-8gj98y.png](<images/wallhaven-8gj98y.png>)
+
+![wallhaven-9667gk.jpg](<images/wallhaven-9667gk.jpg>)  
+[Download wallhaven-9667gk.jpg](<images/wallhaven-9667gk.jpg>)
 
 ![wallhaven-9odwod.png](<images/wallhaven-9odwod.png>)  
 [Download wallhaven-9odwod.png](<images/wallhaven-9odwod.png>)
@@ -442,11 +392,20 @@ A preview of all wallpapers in this repository.
 ![wallhaven-d88z63.jpg](<images/wallhaven-d88z63.jpg>)  
 [Download wallhaven-d88z63.jpg](<images/wallhaven-d88z63.jpg>)
 
+![wallhaven-d8vvlo.png](<images/wallhaven-d8vvlo.png>)  
+[Download wallhaven-d8vvlo.png](<images/wallhaven-d8vvlo.png>)
+
 ![wallhaven-dpgpy3.jpg](<images/wallhaven-dpgpy3.jpg>)  
 [Download wallhaven-dpgpy3.jpg](<images/wallhaven-dpgpy3.jpg>)
 
 ![wallhaven-e8883w.jpg](<images/wallhaven-e8883w.jpg>)  
 [Download wallhaven-e8883w.jpg](<images/wallhaven-e8883w.jpg>)
+
+![wallhaven-ey1pqk.jpg](<images/wallhaven-ey1pqk.jpg>)  
+[Download wallhaven-ey1pqk.jpg](<images/wallhaven-ey1pqk.jpg>)
+
+![wallhaven-eyo36w.jpg](<images/wallhaven-eyo36w.jpg>)  
+[Download wallhaven-eyo36w.jpg](<images/wallhaven-eyo36w.jpg>)
 
 ![wallhaven-gw7x5l.jpg](<images/wallhaven-gw7x5l.jpg>)  
 [Download wallhaven-gw7x5l.jpg](<images/wallhaven-gw7x5l.jpg>)
@@ -454,29 +413,23 @@ A preview of all wallpapers in this repository.
 ![wallhaven-gww7ye.png](<images/wallhaven-gww7ye.png>)  
 [Download wallhaven-gww7ye.png](<images/wallhaven-gww7ye.png>)
 
-![wallhaven-gwwwxd.jpg](<images/wallhaven-gwwwxd.jpg>)  
-[Download wallhaven-gwwwxd.jpg](<images/wallhaven-gwwwxd.jpg>)
-
 ![wallhaven-gwwzpq.jpg](<images/wallhaven-gwwzpq.jpg>)  
 [Download wallhaven-gwwzpq.jpg](<images/wallhaven-gwwzpq.jpg>)
-
-![wallhaven-je3p5w.jpg](<images/wallhaven-je3p5w.jpg>)  
-[Download wallhaven-je3p5w.jpg](<images/wallhaven-je3p5w.jpg>)
 
 ![wallhaven-ly88r2.jpg](<images/wallhaven-ly88r2.jpg>)  
 [Download wallhaven-ly88r2.jpg](<images/wallhaven-ly88r2.jpg>)
 
-![wallhaven-lyyj52.jpg](<images/wallhaven-lyyj52.jpg>)  
-[Download wallhaven-lyyj52.jpg](<images/wallhaven-lyyj52.jpg>)
-
 ![wallhaven-ml9vxy.png](<images/wallhaven-ml9vxy.png>)  
 [Download wallhaven-ml9vxy.png](<images/wallhaven-ml9vxy.png>)
 
+![wallhaven-nkeoo1.jpg](<images/wallhaven-nkeoo1.jpg>)  
+[Download wallhaven-nkeoo1.jpg](<images/wallhaven-nkeoo1.jpg>)
+
+![wallhaven-nmxedy.jpg](<images/wallhaven-nmxedy.jpg>)  
+[Download wallhaven-nmxedy.jpg](<images/wallhaven-nmxedy.jpg>)
+
 ![wallhaven-og3qvp.jpg](<images/wallhaven-og3qvp.jpg>)  
 [Download wallhaven-og3qvp.jpg](<images/wallhaven-og3qvp.jpg>)
-
-![wallhaven-oxqjg7.jpg](<images/wallhaven-oxqjg7.jpg>)  
-[Download wallhaven-oxqjg7.jpg](<images/wallhaven-oxqjg7.jpg>)
 
 ![wallhaven-rqqj97.jpg](<images/wallhaven-rqqj97.jpg>)  
 [Download wallhaven-rqqj97.jpg](<images/wallhaven-rqqj97.jpg>)
@@ -484,14 +437,14 @@ A preview of all wallpapers in this repository.
 ![wallhaven-w5qppr.jpg](<images/wallhaven-w5qppr.jpg>)  
 [Download wallhaven-w5qppr.jpg](<images/wallhaven-w5qppr.jpg>)
 
-![wallhaven-xee72o.png](<images/wallhaven-xee72o.png>)  
-[Download wallhaven-xee72o.png](<images/wallhaven-xee72o.png>)
+![wallhaven-zmo7kw.jpg](<images/wallhaven-zmo7kw.jpg>)  
+[Download wallhaven-zmo7kw.jpg](<images/wallhaven-zmo7kw.jpg>)
 
-![wallhaven-yqq8gx.png](<images/wallhaven-yqq8gx.png>)  
-[Download wallhaven-yqq8gx.png](<images/wallhaven-yqq8gx.png>)
+![wide_tokyonight_lines.png](<images/wide_tokyonight_lines.png>)  
+[Download wide_tokyonight_lines.png](<images/wide_tokyonight_lines.png>)
 
-![wallhaven-yqxxrg.jpg](<images/wallhaven-yqxxrg.jpg>)  
-[Download wallhaven-yqxxrg.jpg](<images/wallhaven-yqxxrg.jpg>)
+![windows-black.png](<images/windows-black.png>)  
+[Download windows-black.png](<images/windows-black.png>)
 
 ![wp11209255-4k-aesthetic-japan-wallpapers.jpg](<images/wp11209255-4k-aesthetic-japan-wallpapers.jpg>)  
 [Download wp11209255-4k-aesthetic-japan-wallpapers.jpg](<images/wp11209255-4k-aesthetic-japan-wallpapers.jpg>)
